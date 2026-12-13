@@ -1,0 +1,14 @@
+*.xlsx
+*.xls
+*.db
+*.sqlite*
+*.pbix
+!dashboard/OutcomeReview.pbix
+data/
+.env
+.venv/
+__pycache__/
+
+/DataSet/
+/private/
+.ipynb_checkpoints/
